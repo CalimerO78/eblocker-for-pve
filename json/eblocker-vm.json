@@ -1,0 +1,50 @@
+{
+  "name": "eBlocker VM",
+  "slug": "eblocker-vm",
+  "categories": [
+    5
+  ],
+  "date_created": "2026-12-18",
+  "type": "vm",
+  "platforms": [
+    "pve"
+  ],
+  "architectures": [
+    "amd64"
+  ],
+  "updateable": false,
+  "privileged": false,
+  "interface_port": 80,
+  "documentation": "https://eblocker.org/en/eblockeros-download/",
+  "website": "https://eblocker.org/",
+  "repository": "https://github.com/eblocker/eblocker",
+  "description": "eBlocker provides network-wide privacy controls and tracker blocking. It uses a dedicated network identity and includes a browser-based setup interface.",
+  "install_methods": [
+    {
+      "type": "default",
+      "script": "vm/eblocker-vm.sh",
+      "config_path": "",
+      "resources": {
+        "cpu": 4,
+        "ram": 4096,
+        "hdd": 8,
+        "os": null,
+        "version": null
+      }
+    }
+  ],
+  "default_credentials": {
+    "username": null,
+    "password": null
+  },
+  "notes": [
+    {
+      "type": "warning",
+      "text": "This candidate uses a 4.1.2 test image with production endpoints. APT updates require device registration."
+    },
+    {
+      "type": "info",
+      "text": "Connect one network interface to an isolated DHCP network before boot. Open http://GUEST-IP/settings/ after initialization."
+    }
+  ]
+}
